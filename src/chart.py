@@ -44,7 +44,7 @@ class Chart:
             if abs((by + bh/2) - sy) < 3:
                 ex = bx + bw/2 if side == "left" else bx - bw/2; pts = [(sx, sy), (ex, sy)]
             else: pts = [(sx, sy), (bx, sy), (bx, by)]
-            lx, ly, anc = (sx + bx)/2, sy - 7, "middle"
+            lx, ly, anc = (sx + pts[1][0])/2, sy - 7, "middle"
         else:
             sx, sy = ax, ay + ah
             if abs(bx - ax) < 1: pts = [(sx, sy), (bx, by)]; lx, ly, anc = sx + 8, (sy + by)/2 + 4, "start"
