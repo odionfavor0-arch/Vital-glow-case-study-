@@ -1,0 +1,67 @@
+[
+ {
+  "id": "O1",
+  "subject": "Your VitaGlow order {{ event.OrderNumber }} is confirmed",
+  "preview": "Here's everything you ordered, plus answers to common questions."
+ },
+ {
+  "id": "O2",
+  "subject": "Your VitaGlow order is on the way",
+  "preview": "Track it any time. It's scheduled to arrive soon."
+ },
+ {
+  "id": "O3",
+  "subject": "Your VitaGlow order has arrived",
+  "preview": "Tell us how it went and get 10% off your next order."
+ },
+ {
+  "id": "P1",
+  "subject": "{{ first_name|default:'there' }}, thank you for being awesome",
+  "preview": "Welcome to the VitaGlow glow-up family."
+ },
+ {
+  "id": "P2",
+  "subject": "Welcome back, {{ first_name|default:'there' }}. Your glow awaits",
+  "preview": "Product care tips to get the most out of your order."
+ },
+ {
+  "id": "P3",
+  "subject": "{{ first_name|default:'there' }}, can you see the glow yet?",
+  "preview": "Two weeks in is when most people notice. Tell us how it's going."
+ },
+ {
+  "id": "P4",
+  "subject": "{{ first_name|default:'there' }}, you've unlocked the Glow Lounge",
+  "preview": "VIP early access: 50% off your first Radiance Serum Set."
+ },
+ {
+  "id": "P5",
+  "subject": "Build your glow: 20% off the Glow Essential Kit",
+  "preview": "The mask, the under-eye treatment and the skin booster, together."
+ },
+ {
+  "id": "P6",
+  "subject": "{{ first_name|default:'there' }}, we miss you (20% off inside)",
+  "preview": "Your next order is 20% off with code GLOWBACK."
+ },
+ {
+  "id": "R1",
+  "subject": "{{ first_name|default:'there' }}, your capsules run out in about a week",
+  "preview": "Plus the next step for the change you want most."
+ },
+ {
+  "id": "R2",
+  "subject": "{{ first_name|default:'there' }}, quick question about your skin",
+  "preview": "One tap tells us what to send you next."
+ },
+ {
+  "id": "R3",
+  "subject": "Your glow is working, {{ first_name|default:'there' }}",
+  "preview": "Never run out: set up auto-refill."
+ },
+ {
+  "id": "R4",
+  "subject": "{{ first_name|default:'there' }}, let's adjust your routine",
+  "preview": "3 quick questions so we can recommend something that fits."
+ }
+]

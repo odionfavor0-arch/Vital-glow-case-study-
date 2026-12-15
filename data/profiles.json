@@ -1,0 +1,3802 @@
+[
+ {
+  "email": "test+vg001@example.com",
+  "first_name": "Maya",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Maya Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg002@example.com",
+  "first_name": "Esther",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Esther Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg003@example.com",
+  "first_name": "Chioma",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Chioma Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg004@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ngozi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg005@example.com",
+  "first_name": "Bisi",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 100.0,
+   "vip": true,
+   "ship_name": "Bisi Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg006@example.com",
+  "first_name": "Maya",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 175.0,
+   "vip": true,
+   "ship_name": "Maya Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg007@example.com",
+  "first_name": "Zainab",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Zainab Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg008@example.com",
+  "first_name": "Amaka",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg009@example.com",
+  "first_name": "Joy",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Joy Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg010@example.com",
+  "first_name": "Ruth",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg011@example.com",
+  "first_name": "Ify",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ify Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg012@example.com",
+  "first_name": "Halima",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Halima Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg013@example.com",
+  "first_name": "Laura",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Laura Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg014@example.com",
+  "first_name": "Nia",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Nia Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg015@example.com",
+  "first_name": "Zainab",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Zainab Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg016@example.com",
+  "first_name": "Tolu",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Tolu Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg017@example.com",
+  "first_name": "Sade",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 172.0,
+   "vip": true,
+   "ship_name": "Sade Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg018@example.com",
+  "first_name": "Nia",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Nia Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg019@example.com",
+  "first_name": "Nia",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Nia Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg020@example.com",
+  "first_name": "Ruth",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": "not_yet"
+  }
+ },
+ {
+  "email": "test+vg021@example.com",
+  "first_name": "Joy",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Joy Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg022@example.com",
+  "first_name": "Sade",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Sade Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg023@example.com",
+  "first_name": "Nia",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Nia Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg024@example.com",
+  "first_name": "Ify",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ify Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg025@example.com",
+  "first_name": "Halima",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 162.0,
+   "vip": true,
+   "ship_name": "Halima Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg026@example.com",
+  "first_name": "Temi",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Temi Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg027@example.com",
+  "first_name": "Zainab",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 100.0,
+   "vip": true,
+   "ship_name": "Zainab Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg028@example.com",
+  "first_name": "Ify",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ify Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": "not_yet"
+  }
+ },
+ {
+  "email": "test+vg029@example.com",
+  "first_name": "Esther",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Esther Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg030@example.com",
+  "first_name": "Ruth",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ruth Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg031@example.com",
+  "first_name": "Ify",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 140.0,
+   "vip": true,
+   "ship_name": "Ify Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg032@example.com",
+  "first_name": "Tolu",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Tolu Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg033@example.com",
+  "first_name": "Laura",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 172.0,
+   "vip": true,
+   "ship_name": "Laura Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg034@example.com",
+  "first_name": "Laura",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 162.0,
+   "vip": true,
+   "ship_name": "Laura Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg035@example.com",
+  "first_name": "Joy",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 132.0,
+   "vip": true,
+   "ship_name": "Joy Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg036@example.com",
+  "first_name": "Zainab",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 125.0,
+   "vip": false,
+   "ship_name": "Zainab Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg037@example.com",
+  "first_name": "Zainab",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 125.0,
+   "vip": false,
+   "ship_name": "Zainab Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg038@example.com",
+  "first_name": "Amaka",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg039@example.com",
+  "first_name": "Ify",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Ify Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg040@example.com",
+  "first_name": "Temi",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 164.0,
+   "vip": true,
+   "ship_name": "Temi Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg041@example.com",
+  "first_name": "Chioma",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Chioma Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg042@example.com",
+  "first_name": "Chioma",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Chioma Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg043@example.com",
+  "first_name": "Zainab",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Zainab Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg044@example.com",
+  "first_name": "Sade",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Sade Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg045@example.com",
+  "first_name": "Grace",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg046@example.com",
+  "first_name": "Ada",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Ada Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg047@example.com",
+  "first_name": "Ify",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Ify Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg048@example.com",
+  "first_name": "Amaka",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg049@example.com",
+  "first_name": "Amaka",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 128.0,
+   "vip": true,
+   "ship_name": "Amaka Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": "not_yet"
+  }
+ },
+ {
+  "email": "test+vg050@example.com",
+  "first_name": "Ada",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ada Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg051@example.com",
+  "first_name": "Halima",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Halima Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg052@example.com",
+  "first_name": "Laura",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Laura Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg053@example.com",
+  "first_name": "Ruth",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg054@example.com",
+  "first_name": "Esther",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Esther Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg055@example.com",
+  "first_name": "Amaka",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg056@example.com",
+  "first_name": "Funmi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Funmi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": "not_yet"
+  }
+ },
+ {
+  "email": "test+vg057@example.com",
+  "first_name": "Joy",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 162.0,
+   "vip": true,
+   "ship_name": "Joy Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg058@example.com",
+  "first_name": "Grace",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg059@example.com",
+  "first_name": "Funmi",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Funmi Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg060@example.com",
+  "first_name": "Ada",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ada Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg061@example.com",
+  "first_name": "Ada",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ada Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg062@example.com",
+  "first_name": "Joy",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Joy Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg063@example.com",
+  "first_name": "Ada",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ada Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg064@example.com",
+  "first_name": "Esther",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Esther Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg065@example.com",
+  "first_name": "Bisi",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Bisi Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg066@example.com",
+  "first_name": "Nia",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Nia Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg067@example.com",
+  "first_name": "Sade",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Sade Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg068@example.com",
+  "first_name": "Maya",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 100.0,
+   "vip": true,
+   "ship_name": "Maya Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg069@example.com",
+  "first_name": "Zainab",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 3,
+   "lifetime_spend": 225.0,
+   "vip": true,
+   "ship_name": "Zainab Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg070@example.com",
+  "first_name": "Amaka",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 132.0,
+   "vip": true,
+   "ship_name": "Amaka Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg071@example.com",
+  "first_name": "Maya",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 3,
+   "lifetime_spend": 294.0,
+   "vip": true,
+   "ship_name": "Maya Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg072@example.com",
+  "first_name": "Zainab",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Zainab Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg073@example.com",
+  "first_name": "Funmi",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Funmi Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg074@example.com",
+  "first_name": "Laura",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Laura Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg075@example.com",
+  "first_name": "Amaka",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg076@example.com",
+  "first_name": "Sade",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 135.0,
+   "vip": true,
+   "ship_name": "Sade Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg077@example.com",
+  "first_name": "Kemi",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Kemi Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg078@example.com",
+  "first_name": "Amaka",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg079@example.com",
+  "first_name": "Nia",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Nia Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg080@example.com",
+  "first_name": "Ify",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ify Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg081@example.com",
+  "first_name": "Ada",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ada Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg082@example.com",
+  "first_name": "Kemi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Kemi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg083@example.com",
+  "first_name": "Ruth",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ruth Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg084@example.com",
+  "first_name": "Maya",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Maya Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg085@example.com",
+  "first_name": "Bisi",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Bisi Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg086@example.com",
+  "first_name": "Kemi",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Kemi Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg087@example.com",
+  "first_name": "Ify",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 140.0,
+   "vip": true,
+   "ship_name": "Ify Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg088@example.com",
+  "first_name": "Ify",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Ify Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg089@example.com",
+  "first_name": "Bisi",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Bisi Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg090@example.com",
+  "first_name": "Zainab",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Zainab Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg091@example.com",
+  "first_name": "Funmi",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Funmi Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg092@example.com",
+  "first_name": "Bisi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Bisi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg093@example.com",
+  "first_name": "Chioma",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Chioma Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg094@example.com",
+  "first_name": "Laura",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Laura Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg095@example.com",
+  "first_name": "Joy",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Joy Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": "not_yet"
+  }
+ },
+ {
+  "email": "test+vg096@example.com",
+  "first_name": "Halima",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Halima Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg097@example.com",
+  "first_name": "Ruth",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ruth Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg098@example.com",
+  "first_name": "Funmi",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Funmi Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg099@example.com",
+  "first_name": "Joy",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Joy Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg100@example.com",
+  "first_name": "Grace",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 175.0,
+   "vip": true,
+   "ship_name": "Grace Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg101@example.com",
+  "first_name": "Sade",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 212.0,
+   "vip": true,
+   "ship_name": "Sade Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg102@example.com",
+  "first_name": "Esther",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Esther Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg103@example.com",
+  "first_name": "Kemi",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 3,
+   "lifetime_spend": 302.0,
+   "vip": true,
+   "ship_name": "Kemi Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg104@example.com",
+  "first_name": "Tolu",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Tolu Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg105@example.com",
+  "first_name": "Ada",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 172.0,
+   "vip": true,
+   "ship_name": "Ada Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg106@example.com",
+  "first_name": "Sade",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Sade Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg107@example.com",
+  "first_name": "Kemi",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Kemi Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg108@example.com",
+  "first_name": "Tolu",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 243.0,
+   "vip": true,
+   "ship_name": "Tolu Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg109@example.com",
+  "first_name": "Kemi",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 3,
+   "lifetime_spend": 230.0,
+   "vip": true,
+   "ship_name": "Kemi Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg110@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ngozi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg111@example.com",
+  "first_name": "Temi",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 163.0,
+   "vip": true,
+   "ship_name": "Temi Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg112@example.com",
+  "first_name": "Esther",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Esther Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg113@example.com",
+  "first_name": "Ada",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ada Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg114@example.com",
+  "first_name": "Chioma",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 100.0,
+   "vip": true,
+   "ship_name": "Chioma Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg115@example.com",
+  "first_name": "Bisi",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Bisi Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg116@example.com",
+  "first_name": "Laura",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Laura Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg117@example.com",
+  "first_name": "Joy",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Joy Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg118@example.com",
+  "first_name": "Grace",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg119@example.com",
+  "first_name": "Ada",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 212.0,
+   "vip": true,
+   "ship_name": "Ada Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg120@example.com",
+  "first_name": "Esther",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 3,
+   "lifetime_spend": 150.0,
+   "vip": true,
+   "ship_name": "Esther Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg121@example.com",
+  "first_name": "Ify",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ify Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg122@example.com",
+  "first_name": "Sade",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Sade Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg123@example.com",
+  "first_name": "Ruth",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg124@example.com",
+  "first_name": "Bisi",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Bisi Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg125@example.com",
+  "first_name": "Joy",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Joy Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg126@example.com",
+  "first_name": "Bisi",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Bisi Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg127@example.com",
+  "first_name": "Funmi",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Funmi Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg128@example.com",
+  "first_name": "Halima",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Halima Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg129@example.com",
+  "first_name": "Zainab",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Zainab Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg130@example.com",
+  "first_name": "Tolu",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Tolu Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg131@example.com",
+  "first_name": "Joy",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Joy Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg132@example.com",
+  "first_name": "Tolu",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Tolu Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg133@example.com",
+  "first_name": "Amaka",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Amaka Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg134@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ngozi Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg135@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Ngozi Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg136@example.com",
+  "first_name": "Grace",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg137@example.com",
+  "first_name": "Nia",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Nia Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg138@example.com",
+  "first_name": "Amaka",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg139@example.com",
+  "first_name": "Grace",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Grace Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg140@example.com",
+  "first_name": "Zainab",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 125.0,
+   "vip": false,
+   "ship_name": "Zainab Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg141@example.com",
+  "first_name": "Esther",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Esther Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg142@example.com",
+  "first_name": "Ada",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 204.0,
+   "vip": true,
+   "ship_name": "Ada Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg143@example.com",
+  "first_name": "Zainab",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 135.0,
+   "vip": true,
+   "ship_name": "Zainab Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg144@example.com",
+  "first_name": "Ada",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ada Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg145@example.com",
+  "first_name": "Nia",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Nia Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg146@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ngozi Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg147@example.com",
+  "first_name": "Ify",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 140.0,
+   "vip": true,
+   "ship_name": "Ify Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg148@example.com",
+  "first_name": "Tolu",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Tolu Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg149@example.com",
+  "first_name": "Chioma",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Chioma Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg150@example.com",
+  "first_name": "Joy",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Joy Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg151@example.com",
+  "first_name": "Maya",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Maya Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg152@example.com",
+  "first_name": "Bisi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Bisi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg153@example.com",
+  "first_name": "Ruth",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg154@example.com",
+  "first_name": "Laura",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 135.0,
+   "vip": true,
+   "ship_name": "Laura Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg155@example.com",
+  "first_name": "Joy",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Joy Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg156@example.com",
+  "first_name": "Nia",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 140.0,
+   "vip": true,
+   "ship_name": "Nia Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg157@example.com",
+  "first_name": "Amaka",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg158@example.com",
+  "first_name": "Chioma",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Chioma Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg159@example.com",
+  "first_name": "Sade",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Sade Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg160@example.com",
+  "first_name": "Joy",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Joy Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg161@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 208.0,
+   "vip": true,
+   "ship_name": "Ngozi Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg162@example.com",
+  "first_name": "Joy",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Joy Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg163@example.com",
+  "first_name": "Zainab",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Zainab Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg164@example.com",
+  "first_name": "Bisi",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Bisi Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg165@example.com",
+  "first_name": "Grace",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg166@example.com",
+  "first_name": "Amaka",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg167@example.com",
+  "first_name": "Maya",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 180.0,
+   "vip": true,
+   "ship_name": "Maya Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg168@example.com",
+  "first_name": "Tolu",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Tolu Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg169@example.com",
+  "first_name": "Laura",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 175.0,
+   "vip": true,
+   "ship_name": "Laura Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg170@example.com",
+  "first_name": "Kemi",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Kemi Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg171@example.com",
+  "first_name": "Ada",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 85.0,
+   "vip": false,
+   "ship_name": "Ada Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg172@example.com",
+  "first_name": "Halima",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Halima Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg173@example.com",
+  "first_name": "Ruth",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg174@example.com",
+  "first_name": "Amaka",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Amaka Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg175@example.com",
+  "first_name": "Funmi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 3,
+   "lifetime_spend": 230.0,
+   "vip": true,
+   "ship_name": "Funmi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg176@example.com",
+  "first_name": "Grace",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg177@example.com",
+  "first_name": "Ada",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ada Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg178@example.com",
+  "first_name": "Bisi",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 122.0,
+   "vip": false,
+   "ship_name": "Bisi Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg179@example.com",
+  "first_name": "Chioma",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Chioma Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg180@example.com",
+  "first_name": "Halima",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 162.0,
+   "vip": true,
+   "ship_name": "Halima Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg181@example.com",
+  "first_name": "Amaka",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Amaka Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg182@example.com",
+  "first_name": "Ruth",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 200.0,
+   "vip": true,
+   "ship_name": "Ruth Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg183@example.com",
+  "first_name": "Esther",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Esther Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg184@example.com",
+  "first_name": "Laura",
+  "last_name": "Eze",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 78.0,
+   "vip": false,
+   "ship_name": "Laura Eze",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg185@example.com",
+  "first_name": "Amaka",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Amaka Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg186@example.com",
+  "first_name": "Grace",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg187@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ngozi Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg188@example.com",
+  "first_name": "Sade",
+  "last_name": "Musa",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Sade Musa",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg189@example.com",
+  "first_name": "Laura",
+  "last_name": "Adeyemi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 3,
+   "lifetime_spend": 150.0,
+   "vip": true,
+   "ship_name": "Laura Adeyemi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": "improved"
+  }
+ },
+ {
+  "email": "test+vg190@example.com",
+  "first_name": "Ruth",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 90.0,
+   "vip": false,
+   "ship_name": "Ruth Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg191@example.com",
+  "first_name": "Halima",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Halima Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg192@example.com",
+  "first_name": "Ify",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 162.0,
+   "vip": true,
+   "ship_name": "Ify Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg193@example.com",
+  "first_name": "Ruth",
+  "last_name": "Okoro",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Okoro",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg194@example.com",
+  "first_name": "Nia",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Nia Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": null,
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg195@example.com",
+  "first_name": "Ruth",
+  "last_name": "Obi",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Ruth Obi",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg196@example.com",
+  "first_name": "Grace",
+  "last_name": "Williams",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Grace Williams",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg197@example.com",
+  "first_name": "Ruth",
+  "last_name": "Bello",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 82.0,
+   "vip": false,
+   "ship_name": "Ruth Bello",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg198@example.com",
+  "first_name": "Bisi",
+  "last_name": "Okafor",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 2,
+   "lifetime_spend": 140.0,
+   "vip": true,
+   "ship_name": "Bisi Okafor",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "glow",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg199@example.com",
+  "first_name": "Laura",
+  "last_name": "Brown",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 50.0,
+   "vip": false,
+   "ship_name": "Laura Brown",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": true,
+   "skin_goal": "even",
+   "skin_check": null
+  }
+ },
+ {
+  "email": "test+vg200@example.com",
+  "first_name": "Ngozi",
+  "last_name": "Johnson",
+  "properties": {
+   "test_profile": true,
+   "total_orders": 1,
+   "lifetime_spend": 125.0,
+   "vip": false,
+   "ship_name": "Ngozi Johnson",
+   "ship_address": "600 Montgomery St, San Francisco, CA 94111",
+   "last_carrier": "USPS Priority Mail",
+   "last_tracking_url": "https://example.com/track",
+   "last_eta": "in 3 days",
+   "sms_consent": false,
+   "skin_goal": "smooth",
+   "skin_check": null
+  }
+ }
+]

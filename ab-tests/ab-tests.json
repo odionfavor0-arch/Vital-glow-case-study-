@@ -1,0 +1,106 @@
+[
+ {
+  "id": "T1",
+  "email": "O1 Order confirmed",
+  "flow": "order",
+  "variable": "FAQ block (delivery, dosage, returns)",
+  "a": "No FAQ block",
+  "b": "With FAQ block",
+  "metric": "Orders that led to a support ticket within 7 days",
+  "lower_better": true,
+  "n": [
+   2400,
+   2400
+  ],
+  "x": [
+   101,
+   62
+  ],
+  "why": "Most tickets after an order ask where it is or how to take the capsules. Answering that in the first email should cut tickets.",
+  "pa": 0.0421,
+  "pb": 0.0258,
+  "z": -3.11,
+  "p": 0.0019,
+  "significant": true,
+  "result": "B wins (2.6% vs 4.2%). Roll out B.",
+  "lift": -38.6
+ },
+ {
+  "id": "T2",
+  "email": "O3 Order delivered",
+  "flow": "order",
+  "variable": "Review incentive",
+  "a": "Review ask, no code",
+  "b": "Review ask + THANKYOU10 (10% off)",
+  "metric": "Reviews left within 14 days",
+  "lower_better": false,
+  "n": [
+   2400,
+   2400
+  ],
+  "x": [
+   139,
+   218
+  ],
+  "why": "Reviews feed the proof in P3 and on the product page. The test checks whether 10% off is worth giving.",
+  "pa": 0.0579,
+  "pb": 0.0908,
+  "z": 4.35,
+  "p": 0.0,
+  "significant": true,
+  "result": "B wins (9.1% vs 5.8%). Roll out B.",
+  "lift": 56.8
+ },
+ {
+  "id": "T3",
+  "email": "P6 We miss you",
+  "flow": "post",
+  "variable": "Subject line",
+  "a": "{first}, we miss you (20% off inside)",
+  "b": "Running low? 20% off your next bottle",
+  "metric": "Reorders within 7 days",
+  "lower_better": false,
+  "n": [
+   1100,
+   1100
+  ],
+  "x": [
+   70,
+   84
+  ],
+  "why": "Tests a feeling-led subject against a practical refill reminder. Offer and send time stay the same.",
+  "pa": 0.0636,
+  "pb": 0.0764,
+  "z": 1.17,
+  "p": 0.2421,
+  "significant": false,
+  "result": "No clear winner yet (7.6% vs 6.4%). Needs about 6,308 per version.",
+  "lift": 20.0
+ },
+ {
+  "id": "T4",
+  "email": "R1 Replenishment",
+  "flow": "post",
+  "variable": "When the reorder email fires",
+  "a": "Day 30 for everyone",
+  "b": "7 days before their bottle runs out",
+  "metric": "Reorders before the bottle ran out",
+  "lower_better": false,
+  "n": [
+   1200,
+   1200
+  ],
+  "x": [
+   138,
+   196
+  ],
+  "why": "Day 30 is a guess. The bottle they bought tells you when they run out, so the reminder can land when it's useful.",
+  "pa": 0.115,
+  "pb": 0.1633,
+  "z": 3.42,
+  "p": 0.0006,
+  "significant": true,
+  "result": "B wins (16.3% vs 11.5%). Roll out B.",
+  "lift": 42.0
+ }
+]
