@@ -66,12 +66,12 @@ def tracker(step):
         bg = GOLD if on else "#ffffff"; fg = "#fff" if on else GOLD
         cells += (f'<td align="center" width="33%" style="font:11px {FONT};color:#fff">'
                   f'<div style="width:40px;height:40px;line-height:40px;border-radius:20px;border:3px solid #e9d7b4;background:{bg};color:{fg};font-size:18px;margin:0 auto 6px">{ico}</div>{lab}</td>')
-    return f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:14px 0"><tr>{cells}</tr></table>'
+    return f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;margin:14px 0"><tr>{cells}</tr></table>'
 
 def header(logo):
     mark = (f'<span style="font:bold 22px Georgia,serif;color:{GOLD}">vital</span> <span style="font:bold 22px Georgia,serif;color:{INK}">order</span>'
             if logo == "order" else f'<span style="font:22px Georgia,serif;color:{GOLD};letter-spacing:.5px">VitaGlow</span>')
-    return (f'<tr><td style="padding:18px 22px 12px"><table role="presentation" width="100%"><tr><td>{mark}</td>'
+    return (f'<tr><td style="padding:18px 22px 12px"><table role="presentation" width="100%" style="width:100%"><tr><td>{mark}</td>'
             f'<td align="right" style="font:bold 12px {FONT};color:{INK}"><a href="#" style="color:{INK};text-decoration:none">Shop</a> &nbsp; <a href="#" style="color:{INK};text-decoration:none">About</a></td></tr></table></td></tr>')
 
 def footer():
@@ -91,9 +91,9 @@ def page(title, pre, logo, body):
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"></head>
 <body style="margin:0;padding:0;background:#f1f1f4">
 <div style="display:none;max-height:0;overflow:hidden">{html.escape(pre)}</div>
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f1f1f4"><tr><td align="center" style="padding:20px 0">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;background:#f1f1f4"><tr><td align="center" style="padding:20px 0">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:100%;background:{PINK};padding:0 12px">
-<tr><td style="padding:0 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff">
+<tr><td style="padding:0 12px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="width:100%;background:#fff">
 {header(logo)}{body}{footer()}
 </table></td></tr></table></td></tr></table></body></html>'''
 
@@ -109,19 +109,19 @@ def product_row(image, name, line, flip=False):
     pic = f'<td width="220" valign="middle">{img(image, name, 220)}</td>'
     txt = (f'<td valign="middle" style="padding:0 16px;font:bold 15px/1.45 {FONT};color:{P}">{name}: <span style="font-weight:600">{line}</span>'
            f'<div style="margin-top:10px;font:bold 13px {FONT};letter-spacing:.5px"><a href="#" style="color:{P};text-decoration:none">SHOP NOW <span style="color:{GOLD}">&#187;&#187;</span></a></div></td>')
-    return f'<tr><td style="padding:14px 18px"><table role="presentation" width="100%"><tr>{txt + pic if flip else pic + txt}</tr></table></td></tr>'
+    return f'<tr><td style="padding:14px 18px"><table role="presentation" width="100%" style="width:100%"><tr>{txt + pic if flip else pic + txt}</tr></table></td></tr>'
 
 # ---------------------------------------------------------------- order status (transactional)
 def o1():
     b = panel(h("Your order has been confirmed") + "<p style='margin:0;font-size:14px'>We're so excited you chose VitaGlow. Welcome to glowing skin!</p>"
               + tracker(1) + btn("View Order", dark=True), pad="26px 22px")
     b += panel(f"<div style='font:bold 22px {FONT};color:{INK}'>Order details</div><div style='font-size:14px;color:{INK}'>Confirmation number <b style='color:{GOLD}'>{{order_no}}</b></div>", bg="#fff", pad="22px 22px 8px")
-    b += (f'<tr><td style="padding:8px 24px 20px"><table role="presentation" width="100%" style="border:2px solid #8c8c8c;font:13px/1.5 {FONT};color:{INK}">'
+    b += (f'<tr><td style="padding:8px 24px 20px"><table role="presentation" width="100%" style="width:100%;border:2px solid #8c8c8c;font:13px/1.5 {FONT};color:{INK}">'
           f'<tr><td width="140" style="padding:10px">{img("order-thumb", "VitaGlow capsules", 120)}</td><td style="padding:10px">{{items}}<span style="color:#777">Ordered {{order_date}}</span></td></tr>'
           f'<tr><td colspan="2" style="border-top:1px solid #ccc;padding:10px"><b>Shipping to</b><br>{{ship_name}}<br>{{ship_addr}}</td></tr>'
           f'<tr><td colspan="2" style="border-top:1px solid #ccc;padding:10px;font-size:15px">Total <b style="float:right;font-size:17px">{{total}}</b></td></tr></table></td></tr>')
     b += panel(f"<div style='font:bold 18px {FONT}'>Questions about your order?</div><p style='margin:6px 0 0;font-size:14px'>Get quick answers on delivery timelines, dosage (2 capsules daily), ingredients, and returns.</p>" + btn("FAQ", dark=True), align="left", pad="20px 22px 6px")
-    b += (f'<tr><td><table role="presentation" width="100%"><tr><td width="55%" style="padding:18px;font:14px/1.6 {FONT};color:{INK}"><b>Customer love</b><br>'
+    b += (f'<tr><td><table role="presentation" width="100%" style="width:100%"><tr><td width="55%" style="padding:18px;font:14px/1.6 {FONT};color:{INK}"><b>Customer love</b><br>'
           f'"Two weeks in and my skin looks fresher and I\'ve got more energy." <br>— Laura W.</td><td width="230">{img("laura", "Customer holding VitaGlow", 230)}</td></tr></table></td></tr>')
     return dict(id="O1", flow="order", title="Order confirmed", subject="Your VitaGlow order {order_no} is confirmed",
                 pre="Here's everything you ordered, plus answers to common questions.", logo="order", body=b,
@@ -177,14 +177,14 @@ def p2():
 
 def p3():
     b = panel(h("SEE THE GLOW DIFFERENCE", 26)
-              + f'<table role="presentation" width="100%" cellpadding="6"><tr><td align="center"><div style="background:#fff;color:{GOLD};font:bold italic 24px Georgia,serif;padding:4px">bye!</div></td>'
+              + f'<table role="presentation" width="100%" cellpadding="6" style="width:100%"><tr><td align="center"><div style="background:#fff;color:{GOLD};font:bold italic 24px Georgia,serif;padding:4px">bye!</div></td>'
               f'<td align="center"><div style="background:#fff;color:{GOLD};font:bold italic 24px Georgia,serif;padding:4px">hi!</div></td></tr>'
               f'<tr><td width="50%" align="center">{img("before-face", "Before", 240)}</td><td width="50%" align="center">{img("after-face", "After", 240)}</td></tr></table>'
               + f"<p style='margin:10px 0 2px;font-size:13px'>Tap the change you want most. We'll tailor your next tips.</p>"
-              + "".join(f'<a href="{{goal_{k}}}" style="text-decoration:none;color:#fff"><table role="presentation" width="100%" style="border-top:3px solid {PINK}"><tr><td width="50%" align="center" style="font:24px {FONT};padding:8px;border-right:3px solid {PINK};color:#fff">{a}</td><td align="center" style="font:24px {FONT};padding:8px;color:#fff">{z} &#8594;</td></tr></table></a>'
+              + "".join(f'<a href="{{goal_{k}}}" style="text-decoration:none;color:#fff"><table role="presentation" width="100%" style="width:100%;border-top:3px solid {PINK}"><tr><td width="50%" align="center" style="font:24px {FONT};padding:8px;border-right:3px solid {PINK};color:#fff">{a}</td><td align="center" style="font:24px {FONT};padding:8px;color:#fff">{z} &#8594;</td></tr></table></a>'
                         for k, a, z in [("glow", "Dull", "Radiant"), ("even", "Dry", "Even tone"), ("smooth", "Patchy", "Hydrated")])
               + btn("See more", dark=True), pad="22px 16px 6px")
-    b += (f'<tr><td style="background:{P};padding:0 16px 16px"><table role="presentation" width="100%" style="background:{LP}"><tr>'
+    b += (f'<tr><td style="background:{P};padding:0 16px 16px"><table role="presentation" width="100%" style="width:100%;background:{LP}"><tr>'
           f'<td width="50%" style="padding:18px;font:bold 16px/1.5 {FONT};color:{P}">"I noticed results after just two weeks!"<br>— Amaka O.' + btn("Drop a Review") + '</td>'
           f'<td width="250">{img("amaka", "Amaka holding VitaGlow capsules", 250)}</td></tr></table></td></tr>')
     return dict(id="P3", flow="post", title="See the glow difference + review", subject="{first}, can you see the glow yet?",
@@ -197,7 +197,7 @@ def p4():
                "<p>It's your moment to elevate your glow routine. VIP perk: enjoy 50% off your first serum set when you shop through this link.</p>" + btn("Unlock My VIP Offer"),
                bg="#fff", color=P, pad="20px 30px 6px")
     b += panel(f"<b style='font-size:15px'>YOUR NEW FAVOURITE</b>", pad="10px")
-    b += (f'<tr><td style="background:{P};padding:6px 14px 16px"><table role="presentation" width="100%"><tr>'
+    b += (f'<tr><td style="background:{P};padding:6px 14px 16px"><table role="presentation" width="100%" style="width:100%"><tr>'
           f'<td width="50%" style="padding:6px;font:bold 12px/1.4 {FONT};color:#fff;text-align:center">{img("brightening-mask", "Brightening Mask", 250, "border:4px solid #a24cb4;margin:0 auto 6px")}Brightening Mask: licorice extract for a natural glow</td>'
           f'<td width="50%" style="padding:6px;font:bold 12px/1.4 {FONT};color:#fff;text-align:center">{img("dark-circle", "Dark Circle Treatment", 250, "border:4px solid #a24cb4;margin:0 auto 6px")}Dark Circle Treatment: brightens the delicate under-eye area</td></tr></table></td></tr>')
     return dict(id="P4", flow="post", title="Glow Lounge (VIP)", subject="{first}, you've unlocked the Glow Lounge",
@@ -243,7 +243,7 @@ def r2():
     btn2 = lambda lab, href, bg, fg: (f'<td width="50%" align="center" style="padding:6px"><a href="{href}" style="display:block;background:{bg};color:{fg};border-radius:14px;'
                                       f'padding:22px 10px;font:bold 18px {FONT};text-decoration:none">{lab}</a></td>')
     b = panel(h("How's your skin after 90 days?", 30) + "<p style='margin:0'>One tap. No forms.</p>", pad="28px 24px 18px")
-    b += (f'<tr><td style="background:{P};padding:0 18px 24px"><table role="presentation" width="100%"><tr>'
+    b += (f'<tr><td style="background:{P};padding:0 18px 24px"><table role="presentation" width="100%" style="width:100%"><tr>'
           + btn2("&#10003; It's better", "{yes_url}", GOLD, "#fff") + btn2("Not yet", "{no_url}", "#fff", P) + '</tr></table></td></tr>')
     b += panel("Hi {first}, you've been glowing with us for about three months. Your answer tells us what to send you next, so you only get what's useful.", bg="#fff", color=P, pad="20px 30px 24px")
     return dict(id="R2", flow="post", title="Day-90 routine check-in", subject="{first}, quick question about your skin",

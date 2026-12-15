@@ -28,11 +28,10 @@ STRAT = {
 
 def email_card(e):
     h = H[e["id"]]
-    orig = (f'<figure><figcaption>My Figma design</figcaption><img src="originals/{e["original"]}.jpg" alt="Original {E(e["title"])} design" loading="lazy"></figure>'
-            if e["original"] else '<figure class="newnote"><figcaption>New for this case study</figcaption><p>No Figma version. Coded straight in HTML in the same VitaGlow style, using my replenishment method.</p></figure>')
+    orig = ''
     return f'''<div class="ecard"><div class="ehead"><span class="eid">{e["id"]}</span><div><b>{E(e["title"])}</b><div class="muted">{E(e["when"])}</div></div></div>
 <div class="pair">{orig}
-<figure><figcaption>Coded HTML email</figcaption><div class="frame" style="height:{h//2}px"><iframe src="emails/preview/{e["id"]}.html" style="height:{h}px" loading="lazy" title="{E(e["title"])}"></iframe></div></figure></div>
+<figure><figcaption>Coded HTML email · <a href="emails/preview/{e["id"]}.html">open</a></figcaption><div class="frame" style="height:{h//2}px"><iframe src="emails/preview/{e["id"]}.html" style="height:{h}px" loading="lazy" title="{E(e["title"])}"></iframe></div></figure></div>
 <p class="subj"><b>Subject:</b> {E(fill(e["subject"], PV))}<br><b>Preview text:</b> {E(e["pre"])}</p><p>{E(e["why"])}</p></div>'''
 
 def sms_cards(flow):
@@ -117,7 +116,7 @@ def page():
 <header><div class="wrap"><div class="brand">VitaGlow</div>
 <h1>Order and post-purchase emails, rebuilt in Klaviyo</h1>
 <p>VitaGlow is a skin-wellness brand selling glow capsules and skincare. I ran its CRM and customer support across email and SMS. This case study rebuilds the order status emails and the post-purchase series I designed, as Klaviyo flows with HTML emails.</p>
-<p>For each flow: the flowchart first, then each email (my Figma design beside the coded HTML), then the strategy and the A/B tests.</p>
+<p>For each flow: the flowchart first, then each coded HTML email, then the strategy and the A/B tests.</p>
 <nav><a href="#order">Flow 1 · Order status</a><a href="#post">Flow 2 · Post-purchase</a><a href="#setup">Klaviyo setup</a></nav></div></header>
 <main class="wrap">
 <div class="results">
@@ -145,7 +144,6 @@ def stage():
     shutil.copytree(f"{ROOT}/images", f"{SITE}/images")
     for e in EMAILS:
         shutil.copy(f"{ROOT}/emails/preview/{e['id']}.html", f"{SITE}/emails/preview/")
-        if e["original"]: shutil.copy(f"{ROOT}/originals/{e['original']}.jpg", f"{SITE}/originals/")
     for c in ["order-flow", "post-purchase-flow"]: shutil.copy(f"{ROOT}/flowcharts/{c}.svg", f"{SITE}/flowcharts/")
     open(f"{SITE}/index.html", "w").write(page()); shutil.copy(f"{SITE}/index.html", f"{ROOT}/index.html")
     print("staged", sum(len(f) for _, _, f in os.walk(SITE)), "files")

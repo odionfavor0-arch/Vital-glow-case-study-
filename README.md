@@ -8,9 +8,10 @@ Live page: open `index.html` (served with GitHub Pages).
 
 ## What's inside
 
-- `index.html` · the case study: each flow, its emails (Figma design beside coded HTML), strategy and A/B tests
+- `index.html` · the case study: each flow, its coded HTML emails, strategy and A/B tests
 - `flowcharts/` · order status flow and post-purchase flow (SVG and PNG)
 - `emails/preview/` · every email with sample data filled in
+- `emails/png/` · a picture of each email
 - `klaviyo-templates/` · the same emails with Klaviyo template tags, plus subject lines
 - `images/klaviyo/` · the transactional flows built as drafts in Klaviyo
 - `ab-tests/` · A/B test reports (illustrative numbers, two-proportion z-test)
